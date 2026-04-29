@@ -1,0 +1,305 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>S.B. Jain Institute - Department of Information Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI;
+  background:linear-gradient(135deg,#0b1020,#1a2a5a);
+  color:white;
+}
+
+/* HEADER */
+header{text-align:center;padding:20px;}
+
+/* NAV */
+nav{text-align:center;}
+nav a{
+  padding:8px 15px;
+  margin:5px;
+  text-decoration:none;
+  color:white;
+  border-radius:20px;
+  background:linear-gradient(90deg,#7dd3fc,#a78bfa);
+}
+
+/* SECTION */
+.section{
+  width:85%;
+  margin:20px auto;
+  padding:20px;
+  background:rgba(255,255,255,0.08);
+  border-radius:12px;
+}
+
+/* TABLE */
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+td,th{
+  border:1px solid rgba(255,255,255,0.2);
+  padding:10px;
+  text-align:center;
+}
+td:hover{
+  background:rgba(125,211,252,0.2);
+  cursor:pointer;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:10px;
+}
+.card{
+  background:rgba(255,255,255,0.1);
+  padding:15px;
+  border-radius:10px;
+  text-align:center;
+  cursor:pointer;
+}
+.card:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 15px #7dd3fc;
+}
+
+/* INFO */
+.info{
+  margin-top:10px;
+  padding:10px;
+  border:1px dashed #7dd3fc;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>S.B. Jain Institute of Technology</h1>
+<h2>Department of Information Technology</h2>
+<p>Innovation • Research • Excellence</p>
+</header>
+
+<nav>
+<a href="#faculty">Faculty</a>
+<a href="#research">Research</a>
+<a href="#timetable">Timetable</a>
+</nav>
+
+<!-- FACULTY -->
+<div class="section" id="faculty">
+<h2>Faculty Directory</h2>
+
+<table>
+<tr><th>Name</th><th>Designation</th><th>Email</th></tr>
+
+<tr onclick="showFaculty('priyanka')">
+<td>Dr. Priyanka Samudre</td><td>Head of Department (CSE)</td><td>priyanka@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('sharma')">
+<td>Dr. A. Sharma</td><td>Professor (AI)</td><td>sharma@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('verma')">
+<td>Prof. R. Verma</td><td>Associate Professor (DS)</td><td>verma@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('iyer')">
+<td>Dr. S. Iyer</td><td>Professor (Cyber Security)</td><td>iyer@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('mehta')">
+<td>Prof. K. Mehta</td><td>Assistant Professor (SE)</td><td>mehta@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('patel')">
+<td>Dr. N. Patel</td><td>Assistant Professor (ML)</td><td>patel@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('kulkarni')">
+<td>Prof. S. Kulkarni</td><td>Assistant Professor (DBMS)</td><td>kulkarni@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('singh')">
+<td>Dr. R. Singh</td><td>Professor (OS)</td><td>singh@sbjit.edu.in</td>
+</tr>
+
+<tr onclick="showFaculty('deshmukh')">
+<td>Prof. P. Deshmukh</td><td>Assistant Professor (CN)</td><td>deshmukh@sbjit.edu.in</td>
+</tr>
+
+</table>
+
+<div class="info" id="facultyInfo">Click a faculty name to view details</div>
+</div>
+
+<!-- RESEARCH -->
+<div class="section" id="research">
+<h2>Research Highlights</h2>
+
+<div class="cards">
+<div class="card" onclick="showResearch('ai')">AI & ML</div>
+<div class="card" onclick="showResearch('cloud')">Cloud</div>
+<div class="card" onclick="showResearch('cyber')">Cyber</div>
+<div class="card" onclick="showResearch('data')">Data</div>
+<div class="card" onclick="showResearch('iot')">IoT</div>
+</div>
+
+<div class="info" id="researchInfo">Click research area</div>
+
+<h3>Achievements</h3>
+<ul>
+<li>250+ Research Papers Published</li>
+<li>30+ International Conferences</li>
+<li>Global Collaborations</li>
+<li>Government Funded Projects</li>
+<li>95% Placement Record</li>
+<li>Startup Incubation Center</li>
+<li>Top Rank in National Hackathons</li>
+</ul>
+</div>
+
+<!-- TIMETABLE -->
+<div class="section" id="timetable">
+<h2>Full Weekly Schedule (9 AM – 5:30 PM)</h2>
+
+<table>
+<tr>
+<th>Day</th>
+<th>9-10</th><th>10-11</th><th>11-12</th>
+<th>12-1</th><th>2-3</th><th>3-4</th><th>4-5:30</th>
+</tr>
+
+<tr><td>Monday</td>
+<td onclick="showClass('AI')">AI</td>
+<td onclick="showClass('DS')">DS</td>
+<td onclick="showClass('CN')">CN</td>
+<td onclick="showClass('SE')">SE</td>
+<td onclick="showClass('ML')">ML</td>
+<td onclick="showClass('LAB')">Lab</td>
+<td onclick="showClass('PRJ')">Project</td>
+</tr>
+
+<tr><td>Tuesday</td>
+<td onclick="showClass('DBMS')">DBMS</td>
+<td onclick="showClass('ML')">ML</td>
+<td onclick="showClass('OS')">OS</td>
+<td onclick="showClass('CN')">CN</td>
+<td onclick="showClass('AI')">AI</td>
+<td onclick="showClass('SEM')">Seminar</td>
+<td onclick="showClass('LAB')">Lab</td>
+</tr>
+
+<tr><td>Wednesday</td>
+<td onclick="showClass('AI')">AI</td>
+<td onclick="showClass('SE')">SE</td>
+<td onclick="showClass('DBMS')">DBMS</td>
+<td onclick="showClass('ML')">ML</td>
+<td onclick="showClass('PRJ')">Project</td>
+<td onclick="showClass('LAB')">Lab</td>
+<td onclick="showClass('WRK')">Workshop</td>
+</tr>
+
+<tr><td>Thursday</td>
+<td onclick="showClass('OS')">OS</td>
+<td onclick="showClass('CN')">CN</td>
+<td onclick="showClass('DS')">DS</td>
+<td onclick="showClass('AI')">AI</td>
+<td onclick="showClass('ML')">ML</td>
+<td onclick="showClass('WRK')">Workshop</td>
+<td onclick="showClass('LAB')">Lab</td>
+</tr>
+
+<tr><td>Friday</td>
+<td onclick="showClass('ML')">ML</td>
+<td onclick="showClass('DBMS')">DBMS</td>
+<td onclick="showClass('SE')">SE</td>
+<td onclick="showClass('OS')">OS</td>
+<td onclick="showClass('AI')">AI</td>
+<td onclick="showClass('LAB')">Lab</td>
+<td onclick="showClass('PRJ')">Project</td>
+</tr>
+
+<tr><td>Saturday</td>
+<td onclick="showClass('SEM')">Seminar</td>
+<td onclick="showClass('WRK')">Workshop</td>
+<td onclick="showClass('PRJ')">Project</td>
+<td>-</td><td>-</td><td>-</td><td>-</td>
+</tr>
+
+<tr><td>Sunday</td>
+<td onclick="showClass('WRK')">Workshop</td>
+<td onclick="showClass('PRJ')">Project</td>
+<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+</tr>
+
+</table>
+
+<div class="info" id="classInfo">Click subject for details</div>
+</div>
+
+<footer class="section">
+<p style="text-align:center;">© 2026 S.B. Jain Institute of Technology</p>
+</footer>
+
+<script>
+
+// FACULTY
+function showFaculty(name){
+  const data={
+    priyanka:"HOD CSE | PhD | 25+ years experience | Academic Leader",
+    sharma:"AI Expert | Deep Learning | 20+ yrs",
+    verma:"Data Science | Big Data Analytics",
+    iyer:"Cyber Security | Ethical Hacker",
+    mehta:"Software Engineering | Cloud Systems",
+    patel:"Machine Learning Researcher",
+    kulkarni:"Database Systems Expert",
+    singh:"Operating Systems Specialist",
+    deshmukh:"Computer Networks Specialist"
+  };
+  document.getElementById("facultyInfo").innerText=data[name];
+}
+
+// RESEARCH
+function showResearch(type){
+  const data={
+    ai:"AI: Deep Learning, NLP, Computer Vision",
+    cloud:"Cloud: AWS, DevOps, Distributed Systems",
+    cyber:"Cyber: Security, Cryptography",
+    data:"Data: Analytics, ML Models",
+    iot:"IoT: Smart Devices & Automation"
+  };
+  document.getElementById("researchInfo").innerText=data[type];
+}
+
+// CLASS
+function showClass(sub){
+  const data={
+    AI:"AI | Dr Sharma | Neural Networks",
+    DS:"DS | Prof Verma | Data Mining",
+    CN:"CN | Dr Iyer | Routing",
+    SE:"SE | Prof Mehta | SDLC",
+    ML:"ML | Regression",
+    DBMS:"DBMS | SQL",
+    OS:"OS | Scheduling",
+    LAB:"Lab Session",
+    PRJ:"Project Work",
+    SEM:"Seminar",
+    WRK:"Workshop"
+  };
+  document.getElementById("classInfo").innerText=data[sub];
+}
+
+</script>
+
+</body>
+</html>
+```
